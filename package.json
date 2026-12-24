@@ -3,7 +3,7 @@
 		"node": ">=16"
 	},
 	"dependencies": {
-		"@discordjs/builders": "1.15.0",
+		"@discordjs/builders": "1.16.0",
 		"@sapphire/time-utilities": "2.0.0",
 		"bluebird": "3.7.2",
 		"colorette": "2.0.20",
